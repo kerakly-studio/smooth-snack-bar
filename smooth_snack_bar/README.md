@@ -21,7 +21,7 @@ SmoothSnackBar allows you to display elegant notification messages from the top 
 
 ## 📸 Preview
 
-![SmoothSnackBar demo](files/demo.gif)
+![SmoothSnackBar demo](https://raw.githubusercontent.com/kerakly-studio/smooth-snack-bar/main/smooth_snack_bar/files/demo.gif)
 
 ---
 
@@ -205,6 +205,20 @@ Feel free to open issues or submit pull requests.
 
 ---
 
-## 📄 License
+## 🌍 More from Kerakly Studio
 
-MIT License
+We build useful apps that solve real problems.
+
+Check out our apps on Google Play:\
+https://play.google.com/store/apps/developer?id=Kerakly+studio
+
+---
+
+## 💙 Support the Project
+
+If you like this package, consider supporting the development:
+
+<a href="https://buymeacoffee.com/murodulloh" target="_blank">
+  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" alt="Buy Me A Coffee">
+</a>
+
