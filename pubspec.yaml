@@ -1,9 +1,9 @@
 name: smooth_snack_bar
 description: A customizable animated overlay snackbar with swipe dismiss and top/bottom support.
 version: 1.0.0
-homepage: hhttps://github.com/kerakly-studio/smooth-snack-bar
-repository: hhttps://github.com/kerakly-studio/smooth-snack-bar
-issue_tracker: hhttps://github.com/kerakly-studio/smooth-snack-bar/issues
+homepage: https://github.com/kerakly-studio/smooth-snack-bar
+repository: https://github.com/kerakly-studio/smooth-snack-bar
+issue_tracker: https://github.com/kerakly-studio/smooth-snack-bar/issues
 
 environment:
   sdk: ^3.6.2
